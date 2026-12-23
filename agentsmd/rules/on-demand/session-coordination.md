@@ -52,8 +52,8 @@ Before starting on an issue, bug, or feature:
    claim wins unless its session is dead).
 
 2. **Claim.** Self-assign the issue (when one exists) and open a PR **at first
-   commit**. Open it ready for review unless it must wait; use a draft or
-   `human:review` for a hold. The open PR is the presence signal every runtime
+   commit**. Open it ready for review unless it must wait; use a draft
+   for a hold. The open PR is the presence signal every runtime
    can read. Put the session id in the PR body. The org workflow arms eligible
    PRs; agents never arm auto-merge.
 
