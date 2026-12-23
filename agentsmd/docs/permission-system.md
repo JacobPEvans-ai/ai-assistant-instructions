@@ -21,5 +21,5 @@ PR there. The project is also moving toward an **auto-mode classifier**, where
 novel commands are governed by intent at runtime rather than by a static
 allow-list.
 
-See [`dryvist/ai-assistant-instructions#680`](https://github.com/dryvist/ai-assistant-instructions/issues/680)
+See [`JacobPEvans-ai/ai-assistant-instructions#680`](https://github.com/JacobPEvans-ai/ai-assistant-instructions/issues/680)
 for the migration that retired the JSON tree formerly at `agentsmd/permissions/`.
