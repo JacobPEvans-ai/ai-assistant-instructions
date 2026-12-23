@@ -73,7 +73,7 @@ get_merged_pr_branches() {
 # Get list of open PR branches to avoid deleting them
 get_open_pr_branches() {
   if command -v gh &> /dev/null; then
-    gh pr list --state open --json headRefName --jq '.[].headRefName' 2>/dev/null || echo ""
+    gh pr list --state open --limit 1000 --json headRefName --jq '.[].headRefName' 2>/dev/null || echo ""
   fi
 }
 
