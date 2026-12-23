@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.35.0](https://github.com/JacobPEvans-ai/ai-assistant-instructions/compare/v1.34.9...v1.35.0) (2026-12-23)
+
+
+### Features
+
+* **agent:** qwen-code-local run j-41a039a5fbf8646b ([da4c1a2](https://github.com/JacobPEvans-ai/ai-assistant-instructions/commit/da4c1a28f4aae83fd0ec0fa043fe67a0ebf325c7))
+* **agent:** qwen-code-local run j-ba659216d1b62779 ([9f30830](https://github.com/JacobPEvans-ai/ai-assistant-instructions/commit/9f3083077851bd0d854caa4ea66d4f8741bee557))
+
+
+### Bug Fixes
+
+* **scripts:** cap open PR lookup with --limit 1000 in cleanup-stale-branches ([#1031](https://github.com/JacobPEvans-ai/ai-assistant-instructions/issues/1031)) ([9f30830](https://github.com/JacobPEvans-ai/ai-assistant-instructions/commit/9f3083077851bd0d854caa4ea66d4f8741bee557))
+
 ## [1.34.9](https://github.com/JacobPEvans-ai/ai-assistant-instructions/compare/v1.34.8...v1.34.9) (2026-12-12)
 
 
