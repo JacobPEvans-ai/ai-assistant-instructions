@@ -58,7 +58,7 @@ system, privileged rebuilds, and every infrastructure converge or apply. When a 
 
 - Branch `feature/<sid8>-<slug>` from the repository's default branch and target it. `<sid8>` is the first 8
   characters after `cse_` in `CLAUDE_CODE_REMOTE_SESSION_ID`, or of the local session ID.
-- Open a PR at your first commit; it is your claim on the work. If it must wait, keep it as a draft or add `human:review`.
+- Open a PR at your first commit; it is your claim on the work. If it must wait, keep it as a draft.
   Check for an open PR on the same change before you start.
 - The org `pr-automerge` workflow arms non-draft PRs without `human:review`; agents never arm auto-merge.
 - A PR under 15 changed lines and under 5 files gets `--label fast-path` at `gh pr create`. The gate then skips
@@ -68,7 +68,8 @@ system, privileged rebuilds, and every infrastructure converge or apply. When a 
   merge commit only.
 - Push work in progress at least every 30 minutes. The sandbox can restart from a fresh clone.
 - Make atomic commits, one change per commit.
-- Never merge a PR by hand or bypass a check. The org workflow waits for required checks; a draft or `human:review` holds a PR for a person.
+- Never merge a PR by hand or bypass a check. The org workflow waits for required checks; a draft holds a PR.
+  `human:review` asks for a session that did not write it; that session reads it and removes the label.
 
 ## What you write
 
