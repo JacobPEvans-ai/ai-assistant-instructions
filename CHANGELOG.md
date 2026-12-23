@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.35.1](https://github.com/JacobPEvans-ai/ai-assistant-instructions/compare/v1.35.0...v1.35.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **changelog:** point old entries at the current repository ([#1035](https://github.com/JacobPEvans-ai/ai-assistant-instructions/issues/1035)) ([78aaa24](https://github.com/JacobPEvans-ai/ai-assistant-instructions/commit/78aaa24a85b98c77c20bc2d655f386fa3ad2c8ad))
+* **permissions:** link the migration issue at the current repository ([#1036](https://github.com/JacobPEvans-ai/ai-assistant-instructions/issues/1036)) ([df33f2c](https://github.com/JacobPEvans-ai/ai-assistant-instructions/commit/df33f2c0c4d2a6e8d11fb80d0136105fa210c0c7))
+* **rules:** human:review asks for a second session ([#1038](https://github.com/JacobPEvans-ai/ai-assistant-instructions/issues/1038)) ([08e2d21](https://github.com/JacobPEvans-ai/ai-assistant-instructions/commit/08e2d21bf6d92f9b4c1b916f52f0e96f803767bf))
+
 ## [1.35.0](https://github.com/JacobPEvans-ai/ai-assistant-instructions/compare/v1.34.9...v1.35.0) (2026-12-23)
 
 
