@@ -33,6 +33,9 @@ repos:
           - "shields.io"
           - "--exclude"
           - "github.com/.*/badge"
+          # The release tag that a new changelog entry compares with exists only after the promotion.
+          - "--exclude"
+          - "github\\.com/[^/]+/[^/]+/compare/"
         files: \.md$
         stages: [pre-push]
   - repo: local
