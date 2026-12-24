@@ -122,10 +122,8 @@ jobs:
     with:
       profile: docs
       token_limits: true
-      # Staged: the gate's zizmor run is new for this repo and reports
-      # pre-existing findings in copilot-ci-fix.yml (trigger, App token)
-      # and issue-auto-resolve.yml
-      # (permissions). Flip this on once those are resolved.
+      # Off: ci-fix.yml needs its workflow_run trigger, and this repository
+      # calls the shared workflows by tag. zizmor reports both.
       zizmor: false
       filters: |
         markdown:
