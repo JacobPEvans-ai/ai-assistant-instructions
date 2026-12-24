@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.36.0](https://github.com/JacobPEvans-ai/ai-assistant-instructions/compare/v1.35.1...v1.36.0) (2026-12-24)
+
+
+### Features
+
+* **ci:** call the shared agent workflows at v4 ([#1043](https://github.com/JacobPEvans-ai/ai-assistant-instructions/issues/1043)) ([f5c4613](https://github.com/JacobPEvans-ai/ai-assistant-instructions/commit/f5c461384da8f53dc4ffbd9c68d0477fb607f526))
+* **ci:** remove the unused agent jobs ([#1041](https://github.com/JacobPEvans-ai/ai-assistant-instructions/issues/1041)) ([926246b](https://github.com/JacobPEvans-ai/ai-assistant-instructions/commit/926246b932ea9ddeee358e97c3324a904b7a89ff))
+
 ## [1.35.1](https://github.com/JacobPEvans-ai/ai-assistant-instructions/compare/v1.35.0...v1.35.1) (2026-12-23)
 
 
